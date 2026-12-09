@@ -92,7 +92,7 @@ npm start
 
 #### Author ####
 
-**Rowshanara Akhter**
+**** Rowshanara Akhter ****
 GitHub: [@rowshanara01](https://github.com/rowshanara01)
 
 #### License ####
