@@ -19,7 +19,7 @@ A modern, responsive frontend for a **multivendor e-commerce platform**, where m
 - **** Language: **** TypeScript
 - **** Framework: **** React / Next.js
 - **** Styling:** CSS / Tailwind CSS
-- **** API:** REST API (backend connects separately)
+- **** API: **** REST API (backend connects separately)
 
 > Update the framework and styling lines if your project uses something different.
 
