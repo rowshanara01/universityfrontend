@@ -74,7 +74,7 @@ npm start
 │   ├── components/  #### Reusable UI components
 │   ├── pages/       #### Application pages / routes
 │   ├── services/    #### API calls
-│   ├── types/       # TypeScript types and interfaces
+│   ├── types/       #### TypeScript types and interfaces
 │   └── styles/      # Global styles
 ├── package.json
 └── tsconfig.json
