@@ -17,7 +17,7 @@ A modern, responsive frontend for a **** multivendor e-commerce platform ****, w
 #### Tech Stack ####
 
 - **** Language: **** TypeScript ****
-- **** Framework: **** React / Next.js
+- **** Framework: **** React / Next.js ****
 - **** Styling: **** CSS / Tailwind CSS
 - **** API: **** REST API (backend connects separately)
 
