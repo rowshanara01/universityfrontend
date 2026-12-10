@@ -71,7 +71,7 @@ npm start
 ```
 ├── public/          # Static assets
 ├── src/
-│   ├── components/  # Reusable UI components
+│   ├── components/  #### Reusable UI components
 │   ├── pages/       # Application pages / routes
 │   ├── services/    # API calls
 │   ├── types/       # TypeScript types and interfaces
