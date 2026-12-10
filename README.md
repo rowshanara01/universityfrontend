@@ -73,7 +73,7 @@ npm start
 ├── src/
 │   ├── components/  #### Reusable UI components
 │   ├── pages/       #### Application pages / routes
-│   ├── services/    # API calls
+│   ├── services/    #### API calls
 │   ├── types/       # TypeScript types and interfaces
 │   └── styles/      # Global styles
 ├── package.json
