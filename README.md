@@ -72,7 +72,7 @@ npm start
 ├── public/          # Static assets
 ├── src/
 │   ├── components/  #### Reusable UI components
-│   ├── pages/       # Application pages / routes
+│   ├── pages/       #### Application pages / routes
 │   ├── services/    # API calls
 │   ├── types/       # TypeScript types and interfaces
 │   └── styles/      # Global styles
