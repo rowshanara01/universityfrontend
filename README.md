@@ -69,7 +69,7 @@ npm start
 #### Project Structure ####
 
 ```
-├── public/          # Static assets
+├── public/          #### Static assets
 ├── src/
 │   ├── components/  #### Reusable UI components
 │   ├── pages/       #### Application pages / routes
